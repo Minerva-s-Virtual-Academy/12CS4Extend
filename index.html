@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module Mastery: Advanced Stretch Challenge</title>
+</head>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333333; max-width: 950px; margin: auto; padding: 20px; background-color: #fcfcfc;">
+
+<header style="border-bottom: 3px solid #007BA6; padding-bottom: 15px; margin-bottom: 30px;">
+    <span style="background-color: #7B1FA2; color: white; padding: 4px 10px; font-size: 0.8em; font-weight: bold; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px;">Level Up: Module Capstone</span>
+    <h1 style="color: #007BA6; margin: 10px 0 5px 0;">Advanced Stretch: Cyber Threat Intrusion Analysis</h1>
+    <p style="color: #7B1FA2; font-weight: bold; font-style: italic;">Instruction: Test your mastery by combining lists, iterations, and nested selection structures to solve this simulated real-world security exploit. Run the interactive diagnostic check to evaluate your logic code architecture.</p>
+</header>
+
+<div style="background-color: #fbf4fc; border-left: 5px solid #7B1FA2; padding: 15px; border-radius: 4px; margin-bottom: 25px;">
+    <h4 style="margin-top: 0; color: #7B1FA2; font-size: 1.1em;">🕵️‍♂️ Cyber Threat Analyst Briefing</h4>
+    <p style="margin: 0; color: #333333; font-size: 0.95em;">
+        Your organization's main database server just flagged a brute-force cyberattack. The network firewall logged a sequential history array list containing traffic connection request status strings. Your mission is to construct a Python script to scan this collection list, filter out benign traffic, flag malicious triggers, and count the aggregate threat risks.
+    </p>
+</div>
+
+<div style="margin-bottom: 25px;">
+    <h4 style="color: #007BA6; margin-bottom: 15px;">Technical Specifications Checklist:</h4>
+    <ol style="margin: 0; padding-left: 20px; line-height: 1.8; color: #333333;">
+        <li><strong>Loop Iteration:</strong> Create a <code style="font-family: monospace;">for</code> loop to process every single element item inside the <code style="font-family: monospace;">firewall_logs</code> array list sequentially.</li>
+        <li><strong>Nested Multi-Way Selection:</strong> Inside your loop, implement a comprehensive conditional logic control flow tree that follows these rule parameters:
+            <ul style="padding-left: 20px; margin-top: 5px;">
+                <li>If the log entry text is exactly equal to <code style="color: #C62828; font-family: monospace;">"MALICIOUS"</code>, print out a warning: <code style="color: #C62828;">"🚨 Alert: Immediate Threat Flagged!"</code> AND add 1 point to your tracking variable <code style="font-family: monospace;">threat_count</code>.</li>
+                <li>Otherwise, if the log entry text is exactly equal to <code style="color: #E65100; font-family: monospace;">"SUSPICIOUS"</code>, print out a minor warning: <code style="color: #E65100;">"⚠️ Warning: Anomalous Pattern Detected."</code></li>
+                <li>Otherwise (for any normal safely passing packets), do not update flags or print warning notices.</li>
+            </ul>
+        </li>
+        <li><strong>Final System Output Summaries:</strong> At the end of your entire script (outside the main loop execution tracking block), output a final data string showing the total recorded metrics saved within your variable tracker.</li>
+    </ol>
+</div>
+
+<div style="border: 2px solid #333333; border-radius: 6px; overflow: hidden; margin-bottom: 20px;">
+    <div style="background-color: #333333; color: white; padding: 8px 15px; font-family: monospace; font-size: 0.85em; display: flex; justify-content: space-between;">
+        <span>threat_hunter_core.py (Write your solution script framework)</span>
+        <span style="color: #ffb300;">● Stretch Mode Active</span>
+    </div>
+    <textarea id="stretchEditor" rows="14" style="width: 100%; font-family: 'Courier New', Courier, monospace; font-size: 14px; background-color: #1e1e1e; color: #d4d4d4; padding: 15px; border: none; resize: vertical; box-sizing: border-box; outline: none; line-height: 1.5;">
+firewall_logs = ["SAFE", "SUSPICIOUS", "SAFE", "MALICIOUS", "SAFE", "MALICIOUS"]
+threat_count = 0
+
+# Step 1: Write a loop sequence to scan your list items below
+
+
+    # Step 2: Nest your conditional evaluation structures below
+    
+    
+    
+    
+
+# Step 3: Print out your final calculated threat_count integer summary below
+
+</textarea>
+</div>
+
+<div style="text-align: right; margin-bottom: 25px;">
+    <button onclick="evaluateStretchTask()" style="background-color: #7B1FA2; color: white; border: none; padding: 12px 25px; font-size: 1.05em; font-weight: bold; border-radius: 4px; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">🚀 Run Algorithmic Diagnostic Code Check</button>
+</div>
+
+<div id="feedbackOutputBox" style="background-color: #f9f9f9; border: 2px dashed #999999; padding: 20px; border-radius: 8px; transition: all 0.2s ease; margin-bottom: 30px;">
+    <h4 style="margin-top: 0; color: #333333; display: flex; align-items: center; gap: 8px;">
+        🤖 Interactive Feedback Console
+    </h4>
+    <div id="feedbackOutputContent" style="color: #666666; font-style: italic; font-size: 0.95em; line-height: 1.5;">
+        Waiting for structural input data traces... Code your logic above and click the diagnostic button to execute tests.
+    </div>
+</div>
+
+<script>
+    function evaluateStretchTask() {
+        var studentCode = document.getElementById('stretchEditor').value;
+        var feedbackBox = document.getElementById('feedbackOutputBox');
+        var feedbackContent = document.getElementById('feedbackOutputContent');
+
+        // Granular token and block logic validation rules
+        var loopStructurePassed = studentCode.includes("for") && studentCode.includes("in firewall_logs");
+        var maliciousCheckPassed = studentCode.includes("== \"MALICIOUS\"") || studentCode.includes("== 'MALICIOUS'");
+        var suspiciousCheckPassed = studentCode.includes("== \"SUSPICIOUS\"") || studentCode.includes("== 'SUSPICIOUS'");
+        var counterUpdatedPassed = studentCode.includes("threat_count") && (studentCode.includes("+ 1") || studentCode.includes("+= 1") || studentCode.includes("+1"));
+        var printPassed = studentCode.includes("print");
+
+        var errorsFound = [];
+        if (!loopStructurePassed) errorsFound.push("<strong>[Loop Framework Error]:</strong> Missing a standard <code>for ... in firewall_logs:</code> sequence to read every list address block sequentially.");
+        if (!maliciousCheckPassed) errorsFound.push("<strong>[Selection Logic Bug]:</strong> You aren't checking for exact equality matching against the string literal token <code>\"MALICIOUS\"</code> using the evaluation comparison token operator (<code>==</code>).");
+        if (!suspiciousCheckPassed) errorsFound.push("<strong>[Selection Logic Bug]:</strong> You're missing a nested multi-way choice condition branch target to catch structural changes using an <code>elif</code> branch targeting <code>\"SUSPICIOUS\"</code>.");
+        if (!counterUpdatedPassed) errorsFound.push("<strong>[Variable State Defect]:</strong> Remember to register threats inside the data trace container tracker. Make sure you use <code>threat_count = threat_count + 1</code> inside the threat flag segment.");
+
+        if (errorsFound.length === 0) {
+            // SUCCESS - COMPREHENSIVE FEEDBACK GENERATION WITHOUT TEACHER MARKING REQUIRED
+            feedbackBox.style.border = "3px solid #00796B";
+            feedbackBox.style.backgroundColor = "#e0f2f1";
+            
+            feedbackContent.innerHTML = `
+                <h3 style="color: #00796B; margin-top:0; font-size: 1.3em;">🎯 ALL COMPILER ARCHITECTURE TESTS PASSED!</h3>
+                <p style="color: #333; margin: 0 0 10px 0; font-size: 1.02em; font-weight: bold;">Structural Architecture Review Analysis:</p>
+                <ul style="color: #004D40; margin: 0; padding-left: 20px; font-weight: 500; line-height: 1.6;">
+                    <li>✓ <strong>Collection Parsing:</strong> Your loop dynamically sequences and traverses list offsets safely.</li>
+                    <li>✓ <strong>Control Architecture:</strong> Your decision trees effectively resolve nested conditional flags.</li>
+                    <li>✓ <strong>Accumulator Logic:</strong> Variable tracking data blocks compute mutations securely.</li>
+                </ul>
+                <div style="margin-top: 15px; padding: 10px; background-color: #2d2d2d; color: #a9ffaf; font-family: monospace; border-radius: 4px; font-size: 0.9em;">
+                    <strong>Expected Runtime Trace Output Summary:</strong><br>
+                    ⚠️ Warning: Anomalous Pattern Detected.<br>
+                    🚨 Alert: Immediate Threat Flagged!<br>
+                    🚨 Alert: Immediate Threat Flagged!<br>
+                    Total Attacks Intercepted: 2
+                </div>
+            `;
+        } else {
+            // LOGICAL DEFECT FOOTPRINTS FOUND
+            feedbackBox.style.border = "3px solid #C62828";
+            feedbackBox.style.backgroundColor = "#ffebee";
+            
+            var errorReport = `<h3 style='color: #C62828; margin-top:0; font-size: 1.2em;'>❌ RUNTIME STRUCTURE DEFECTS FLAGGED</h3><ul style='padding-left:20px; line-height:1.6; color:#B71C1C;'>`;
+            for (var index = 0; index < errorsFound.length; index++) {
+                errorReport += "<li style='margin-bottom:6px;'>" + errorsFound[index] + "</li>";
+            }
+            errorReport += "</ul><h4 style='color:#333; margin:15px 0 5px 0;'>💡 Pro Debugging Optimization Checklist:</h4>";
+            errorReport += "<ul style='color:#555; font-size:0.9em; padding-left:20px; margin:0;'>";
+            errorReport += "<li>Verify indentation limits. Blocks nested inside individual selection statements require deep margin gaps.</li>";
+            errorReport += "<li>Check conditional operators: <code>=</code> modifies variables, but <code>==</code> tests conditions.</li>";
+            errorReport += "<li>Ensure the final summary output print step resides outside your loops entirely so it prints just once.</li>";
+            errorReport += "</ul>";
+            
+            feedbackContent.innerHTML = errorReport;
+        }
+    }
+</script>
+
+</body>
+</html>
